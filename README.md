@@ -1,41 +1,54 @@
-# 👋 Hello, I'm Marios!
+<p align="center">
+  <a href="https://cv.mariosplaton.gr/">
+    <img src="https://raw.githubusercontent.com/mariosplaton123/portfolio-cv/main/assets/brand-banner.png" alt="Marios Platon — IT Support & Infrastructure" width="100%">
+  </a>
+</p>
 
-I'm a passionate Computer Science Student working on exciting projects and constantly learning new technologies. Currently, I'm focused on developing a CO-OP RPG Game while pursuing my studies in computer science at Iek Delta 360.
+# Hi, I'm Marios Platon
 
-## 🌱 What I'm Up To:
-- Working on a CO-OP RPG Game 🎮
-- Studying computer science at Iek Delta 360 📚
-- Learning the ins and outs of the Godot Game Engine 🚀
+**IT Support Technician · L1/L2 Helpdesk · Windows & Active Directory**
 
-## 🚀 Tech Stack:
-I love to experiment with various technologies. Here are some of the tools and languages I frequently use:
+I work in end-user support, troubleshooting Windows workstations, applications, printers and peripherals. My role also includes user administration in Active Directory and Microsoft 365, alongside basic VM operations in VMware vSphere.
 
-![Tech Stack](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white)
-![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=#7D929E)
-![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-![Wix](https://img.shields.io/badge/wix-000?style=for-the-badge&logo=wix&logoColor=white)
+Outside work, I explore self-hosting in a personal Proxmox home lab and build small software projects.
 
-## 📊 GitHub Stats:
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mariosplaton123&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mariosplaton123&theme=dark&hide_border=false)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mariosplaton123&theme=dark&hide_border=false&layout=compact)
+[Portfolio](https://cv.mariosplaton.gr/) · [View / Save CV](https://cv.mariosplaton.gr/cv-en.html) · [Home Lab](https://cv.mariosplaton.gr/homelab.html) · [Contact](https://cv.mariosplaton.gr/contact.html)
 
-## 🏆 GitHub Trophies:
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=mariosplaton123&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## What I work with
+
+| Experience | Technologies |
+| --- | --- |
+| Independent use | Windows troubleshooting, Active Directory, WordPress / WooCommerce |
+| Foundational familiarity | Microsoft 365 Admin Center, VMware vSphere (VM power on / restart), Proxmox VE, Linux CLI, HTML / CSS / JavaScript |
+| Guided practice | TCP/IP, DNS, DHCP, Python, C#, SQL |
+
+## Projects
+
+| Project | Overview |
+| --- | --- |
+| [Portfolio & CV](https://github.com/mariosplaton123/portfolio-cv) | Bilingual English / Greek portfolio with a printable CV, project case studies and an interactive terminal. |
+| [Killing Joke — Global Game Jam](https://github.com/mariosplaton123/Killing-Joke-Platformer-Game) | Collaborative Unity game development at Global Game Jam 2024, exploring teamwork and rapid prototyping. |
+| [Python Notepad](https://github.com/mariosplaton123/Python-Notepad) | A small Python desktop project for creating, editing and saving text files. |
+
+## Home lab
+
+A personal learning environment built around **Proxmox VE**, exploring:
+
+- **TrueNAS** for network-attached storage.
+- **Pi-hole** for DNS filtering and **Uptime Kuma** for availability monitoring.
+- **Matrix / Synapse with Element** for self-hosted messaging.
+- **Cloudflare Tunnel** for remote access to the messaging service.
+
+Configuration and deployment are AI-assisted; this is an ongoing learning environment.
+
+[Explore the home lab case study →](https://cv.mariosplaton.gr/homelab.html)
+
+## Education & certifications
+
+- IT Applications Technician — IEK Delta 360, Patras
+- Cisco Networking Essentials · Cisco Endpoint Security · ECDL Advanced
+- English C1 · French B1
 
 ---
 
-[![Profile Visitors](https://visitcount.itsvg.in/api?id=mariosplaton123&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- This README was proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Interested in my work? [Visit my portfolio](https://cv.mariosplaton.gr/) or [get in touch](https://cv.mariosplaton.gr/contact.html).
