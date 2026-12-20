@@ -20,7 +20,7 @@ Outside work, I explore self-hosting in a personal Proxmox home lab and build sm
 | --- | --- |
 | Independent use | Windows troubleshooting, Active Directory, WordPress / WooCommerce |
 | Foundational familiarity | Microsoft 365 Admin Center, VMware vSphere (VM power on / restart), Proxmox VE, Linux CLI, HTML / CSS / JavaScript |
-| Guided practice | TCP/IP, DNS, DHCP, Python, C#, SQL |
+| Currently learning | TCP/IP, DNS, DHCP, Python, C#, SQL |
 
 ## Certifications
 
