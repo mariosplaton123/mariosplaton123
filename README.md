@@ -22,6 +22,15 @@ Outside work, I explore self-hosting in a personal Proxmox home lab and build sm
 | Foundational familiarity | Microsoft 365 Admin Center, VMware vSphere (VM power on / restart), Proxmox VE, Linux CLI, HTML / CSS / JavaScript |
 | Guided practice | TCP/IP, DNS, DHCP, Python, C#, SQL |
 
+## Certifications
+
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/MariosAngelosPlaton-9928/35CE13048ADA4D26?sharingId=B3934DBE37D6D28"><img src="https://cv.mariosplaton.gr/assets/ms-fundamentals-badge.svg" alt="Microsoft Certified: Fundamentals" width="96" align="left"></a>
+
+**Microsoft 365 Certified: Copilot and Agent Administration Fundamentals** (AB-900)  
+Earned December 2026 · [Verify on Microsoft Learn](https://learn.microsoft.com/api/credentials/share/en-us/MariosAngelosPlaton-9928/35CE13048ADA4D26?sharingId=B3934DBE37D6D28)
+
+<br clear="left">
+
 ## Projects
 
 | Project | Overview |
