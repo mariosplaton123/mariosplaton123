@@ -8,7 +8,7 @@
 
 **IT Support Technician · L1/L2 Helpdesk · Windows & Active Directory**
 
-I work in end-user support, troubleshooting Windows workstations, applications, printers and peripherals. My role also includes user administration in Active Directory and Microsoft 365, alongside basic VM operations in VMware vSphere.
+I work in end-user support, troubleshooting Windows workstations, applications, printers and peripherals. My role also includes user administration in Active Directory and Microsoft 365.
 
 Outside work, I explore self-hosting in a personal Proxmox home lab and build small software projects.
 
@@ -16,11 +16,11 @@ Outside work, I explore self-hosting in a personal Proxmox home lab and build sm
 
 ## What I work with
 
-| Experience | Technologies |
+| Area | Technologies |
 | --- | --- |
-| Independent use | Windows troubleshooting, Active Directory, WordPress / WooCommerce |
-| Foundational familiarity | Microsoft 365 Admin Center, VMware vSphere (VM power on / restart), Proxmox VE, Linux CLI, HTML / CSS / JavaScript |
-| Currently learning | TCP/IP, DNS, DHCP, Python, C#, SQL |
+| Support & administration | Windows troubleshooting, Active Directory, Microsoft 365 Admin Center |
+| Infrastructure & web | Proxmox VE, Linux CLI, WordPress / WooCommerce, HTML / CSS / JavaScript |
+| Networking & programming | TCP/IP, DNS, DHCP, Python, C#, SQL |
 
 ## Certifications
 
