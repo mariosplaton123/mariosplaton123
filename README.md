@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://cv.mariosplaton.gr/">
-    <img src="https://raw.githubusercontent.com/mariosplaton123/portfolio-cv/main/assets/brand-banner.png" alt="Marios Platon — IT Support & Infrastructure" width="100%">
+    <img src="https://cv.mariosplaton.gr/assets/brand-banner.png" alt="Marios Platon — IT Support & Infrastructure" width="100%">
   </a>
 </p>
 
@@ -26,7 +26,7 @@ Outside work, I explore self-hosting in a personal Proxmox home lab and build sm
 
 | Project | Overview |
 | --- | --- |
-| [Portfolio & CV](https://github.com/mariosplaton123/portfolio-cv) | Bilingual English / Greek portfolio with a printable CV, project case studies and an interactive terminal. |
+| [Portfolio & CV](https://cv.mariosplaton.gr) | Bilingual English / Greek portfolio with a printable CV, project case studies and an interactive terminal. |
 | [Killing Joke — Global Game Jam](https://github.com/mariosplaton123/Killing-Joke-Platformer-Game) | Collaborative Unity game development at Global Game Jam 2024, exploring teamwork and rapid prototyping. |
 | [Python Notepad](https://github.com/mariosplaton123/Python-Notepad) | A small Python desktop project for creating, editing and saving text files. |
 
